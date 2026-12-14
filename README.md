@@ -23,9 +23,8 @@
 | نسخه | لینک |
 |---|---|
 | 💻 ویندوز (نصب) | **[دانلود IranShareDesktop-1.3.0.msi](https://github.com/nightmareAh/IranShare/releases/latest/download/IranShareDesktop-1.3.0.msi)**&#8203; |
-| 📱 اندروید | **[دانلود IranShare-1.3.0.apk](https://github.com/nightmareAh/IranShare/releases/latest/download/IranShare-1.3.0.apk)**&#8203; |
+| 📱 میتونید نسخه اندروید رو از مایکت یا کافه بازار دریافت کنید
 
-> همه‌ی نسخه‌ها در صفحه‌ی [Releases](https://github.com/nightmareAh/IranShare/releases) موجودند.
 
 > 💡 اگر ویندوز هنگام نصب پیام SmartScreen داد: **More info → Run anyway**
 
